@@ -107,9 +107,9 @@ Evaluated on multi-source public gathering datasets:
 
 | Model Architecture | Model Family | Test MAE ↓ | Test RMSE ↓ | Accuracy ↑ | Inference | Status |
 |---|---|---|---|---|---|---|
-| **Attention-LSTM Neural Net** | Deep Recurrent + Attention | **0.3027** | **0.5393** | **98.94%** | 0.80 ms | **Recommended (Best Flow Learner)** |
+| **Attention-LSTM Neural Net** | Deep Recurrent + Attention | **0.3027** | **0.5393** | **95.94%** | 0.80 ms | **Recommended (Best Flow Learner)** |
 | **Super Ensemble** | Stacked (Ridge+GB+KNN) | 0.3796 | 0.6400 | 94.85% | 0.45 ms | Competitive Baseline |
-| **Ridge Regression** | Regularized L2 Linear | 0.4842 | 0.8143 | 98.04% | 0.08 ms | Fast Edge Baseline |
+| **Ridge Regression** | Regularized L2 Linear | 0.4842 | 0.8143 | 93.88% | 0.08 ms | Fast Edge Baseline |
 | **Gradient Boosting** | Ensemble Decision Trees | 0.3899 | 0.6732 | 94.04% | 0.32 ms | Non-Linear Baseline |
 | **K-Nearest Neighbors** | Instance Based (k=5) | 0.5265 | 0.8892 | 93.22% | 0.60 ms | Local Density Reference |
 | **Naive Persistence** | Zero-Learning ($t \to t+1$) | 0.4417 | 0.7871 | 98.04% | < 0.01 ms | Lagging Reference |

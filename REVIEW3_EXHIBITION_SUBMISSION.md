@@ -66,9 +66,9 @@ Our system proposes an **end-to-end spatio-temporal predictive pipeline**:
 
 ### Module 5: Empirical Model Comparison & Leaderboard (Step 5)
 - Evaluates 6 distinct machine learning and deep learning architectures:
-  1. **Attention-LSTM Neural Network** (MAE: 0.3027, Accuracy: 98.94%) — *Top Performer*
+  1. **Attention-LSTM Neural Network** (MAE: 0.3027, Accuracy: 95.94%) — *Top Performer*
   2. **Super Ensemble (Ridge + GB + KNN)** (MAE: 0.3796, Accuracy: 94.85%)
-  3. **Ridge Regression (L2 Regularized Linear)** (MAE: 0.4842, Accuracy: 98.04%)
+  3. **Ridge Regression (L2 Regularized Linear)** (MAE: 0.4842, Accuracy: 93.88%)
   4. **Gradient Boosting Trees** (MAE: 0.3899, Accuracy: 94.04%)
   5. **K-Nearest Neighbors (KNN)** (MAE: 0.5265, Accuracy: 93.22%)
   6. **Naive Persistence Baseline** (MAE: 0.4417, Accuracy: 98.04%)

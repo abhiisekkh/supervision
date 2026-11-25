@@ -330,25 +330,38 @@ def draw_grid(
     for row in range(grid_size):
         for col in range(grid_size):
             zone_index = row * grid_size + col
-            x = col * cell_w + 10
-            y = row * cell_h + 30
+            x = col * cell_w + 14
+            y = row * cell_h + 36
+
+            # High-contrast label background badge for crisp readability
+            label_z = f"Z{zone_index + 1}"
+            label_stat = f"{zone_counts[zone_index]} | {zone_statuses[zone_index]}"
+            
+            # Semi-transparent dark pill background behind text
+            badge_bg = frame.copy()
+            cv2.rectangle(badge_bg, (x - 6, y - 26), (x + 190, y + 36), (15, 20, 28), -1)
+            frame[:] = cv2.addWeighted(badge_bg, 0.65, frame, 0.35, 0)
+            cv2.rectangle(frame, (x - 6, y - 26), (x + 190, y + 36), (60, 75, 95), 1)
+
             cv2.putText(
                 frame,
-                f"Z{zone_index + 1}",
+                label_z,
                 (x, y),
                 cv2.FONT_HERSHEY_SIMPLEX,
-                1.0,
-                (255, 255, 255),
+                0.9,
+                (20, 220, 200),  # Crisp Teal
                 2,
+                cv2.LINE_AA,
             )
             cv2.putText(
                 frame,
-                f"{zone_counts[zone_index]} | {zone_statuses[zone_index]}",
-                (x, y + 28),
+                label_stat,
+                (x, y + 26),
                 cv2.FONT_HERSHEY_SIMPLEX,
-                0.6,
+                0.65,
                 (255, 255, 255),
                 2,
+                cv2.LINE_AA,
             )
             if zone_tracker_ids is not None:
                 ids = zone_tracker_ids[zone_index]
@@ -368,9 +381,10 @@ def draw_grid(
                         f"{prefix} {chunk}",
                         (x, y + 54 + (line_index * 22)),
                         cv2.FONT_HERSHEY_SIMPLEX,
-                        0.5,
-                        (255, 255, 255),
+                        0.52,
+                        (220, 230, 242),
                         1,
+                        cv2.LINE_AA,
                     )
 
     return frame

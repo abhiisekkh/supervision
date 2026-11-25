@@ -287,30 +287,38 @@ def draw_zones_with_predictions(
     for row in range(grid_size):
         for col in range(grid_size):
             zone_index = row * grid_size + col
-            x = col * cell_w + 12
-            y = row * cell_h + 35
-            
-            # Zone number - BRIGHT YELLOW
+            x = col * cell_w + 14
+            y = row * cell_h + 36
+
+            # High-contrast semi-transparent label background box
+            current_text = f"Current: {zone_counts[zone_index]} ({zone_statuses[zone_index]})"
+            badge_bg = frame.copy()
+            cv2.rectangle(badge_bg, (x - 6, y - 26), (x + 230, y + 40), (15, 20, 28), -1)
+            frame[:] = cv2.addWeighted(badge_bg, 0.70, frame, 0.30, 0)
+            cv2.rectangle(frame, (x - 6, y - 26), (x + 230, y + 40), (60, 75, 95), 1)
+
+            # Zone number - Crisp Teal / Cyan
             cv2.putText(
                 frame,
                 f"Z{zone_index + 1}",
                 (x, y),
                 cv2.FONT_HERSHEY_SIMPLEX,
-                1.2,
-                (0, 255, 255),  # Bright yellow
-                3,
+                0.95,
+                (20, 220, 200),
+                2,
+                cv2.LINE_AA,
             )
             
-            # Current count | status - BRIGHT WHITE
-            current_text = f"Current: {zone_counts[zone_index]} ({zone_statuses[zone_index]})"
+            # Current count | status - Crisp White
             cv2.putText(
                 frame,
                 current_text,
-                (x, y + 32),
+                (x, y + 28),
                 cv2.FONT_HERSHEY_SIMPLEX,
-                0.7,
-                (255, 255, 255),  # White
+                0.68,
+                (255, 255, 255),
                 2,
+                cv2.LINE_AA,
             )
             
             # Predicted total - Show in red if predicted danger
