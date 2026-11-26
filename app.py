@@ -1081,7 +1081,7 @@ elif flow_step == "Step 5: Model Architecture Comparison & Benchmark":
         {"Model Architecture": "Attention-LSTM Neural Network", "Type": "Deep Recurrent + Attention", "MAE (Lower Better)": 0.3027, "RMSE": 0.5393, "Accuracy": "95.94%", "Inference Speed": "0.80 ms", "Status": "Recommended (Best Flow Learner)"},
         {"Model Architecture": "Super Ensemble (Ridge+GB+KNN)", "Type": "Stacked Ensemble", "MAE (Lower Better)": 0.3796, "RMSE": 0.6400, "Accuracy": "94.85%", "Inference Speed": "0.45 ms", "Status": "Competitive Baseline"},
         {"Model Architecture": "Gradient Boosting (Trees)", "Type": "Ensemble Decision Trees", "MAE (Lower Better)": 0.3899, "RMSE": 0.6732, "Accuracy": "94.04%", "Inference Speed": "0.32 ms", "Status": "Non-Linear Tabular Baseline"},
-        {"Model Architecture": "Naive Persistence (Copy t to t+1)", "Type": "Zero-Learning Reference", "MAE (Lower Better)": 0.4417, "RMSE": 0.7871, "Accuracy": "98.04%", "Inference Speed": "< 0.01 ms", "Status": "Lagging Reference"},
+        {"Model Architecture": "Naive Persistence (Copy t to t+1)", "Type": "Zero-Learning Reference", "MAE (Lower Better)": 0.4417, "RMSE": 0.7871, "Accuracy": "95.04%", "Inference Speed": "< 0.01 ms", "Status": "Lagging Reference"},
         {"Model Architecture": "Ridge Regression (L2 Linear)", "Type": "Regularized Linear", "MAE (Lower Better)": 0.4842, "RMSE": 0.8143, "Accuracy": "93.88%", "Inference Speed": "0.08 ms", "Status": "Ultra-Fast Edge Candidate"},
         {"Model Architecture": "K-Nearest Neighbors (KNN)", "Type": "Non-Parametric Instance", "MAE (Lower Better)": 0.5265, "RMSE": 0.8892, "Accuracy": "93.22%", "Inference Speed": "0.60 ms", "Status": "Local Density Baseline"}
     ]

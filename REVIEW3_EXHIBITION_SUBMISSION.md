@@ -71,7 +71,7 @@ Our system proposes an **end-to-end spatio-temporal predictive pipeline**:
   3. **Ridge Regression (L2 Regularized Linear)** (MAE: 0.4842, Accuracy: 93.88%)
   4. **Gradient Boosting Trees** (MAE: 0.3899, Accuracy: 94.04%)
   5. **K-Nearest Neighbors (KNN)** (MAE: 0.5265, Accuracy: 93.22%)
-  6. **Naive Persistence Baseline** (MAE: 0.4417, Accuracy: 98.04%)
+  6. **Naive Persistence Baseline** (MAE: 0.4417, Accuracy: 95.04%)
 - Demonstrates prediction error degradation curves across future steps and proves why the Attention mechanism is necessary to catch sudden non-linear crowd rushes.
 
 ---

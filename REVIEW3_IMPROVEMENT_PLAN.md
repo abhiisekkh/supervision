@@ -12,7 +12,7 @@
 |---|---|---|
 | **"A project like this cannot be multi-environment; setups differ by environment."** | You claimed multi-environment generalization, but used fixed bounding grids and static count numbers across completely different camera perspectives. | **Scope to Metro / Railway Transit Stations.** Explain that transit environments have structured zones (platforms, concourses, turnstiles, escalator landings). Introduce **Per-Zone Calibration / Camera Homography normalization**. |
 | **"It just compares crowd count with a threshold — this is not a final year project."** | [detect_people.py line 364](file:///Users/abhisekh/Desktop/supervision/detect_people.py#L364): `if count < 5: LOW elif count < 15: MEDIUM...` <br>They saw an `if-else` statement doing the classification! | **Replace static count thresholds with a Multi-Modal Congestion Index (Density + Velocity Decay + Inflow Divergence).** Emphasize that the LSTM forecasts this index **seconds before** the count accumulates. |
-| **"Naive Baseline gets 98.04% vs LSTM 98.94% — why do we need ML?"** | Due to severe class imbalance (most frames are empty/normal flow), a model that predicts "LOW" constantly gets 98% overall accuracy. | **Show Class-Specific Metrics (Precision, Recall, F1 for CRITICAL/HIGH), Confusion Matrix, and MAE/RMSE curve over time horizons.** |
+| **"Naive Baseline gets 95.04% vs LSTM 95.94% — why do we need ML?"** | Due to severe class imbalance (most frames are empty/normal flow), a model that predicts "LOW" constantly gets 95% overall accuracy. | **Show Class-Specific Metrics (Precision, Recall, F1 for CRITICAL/HIGH), Confusion Matrix, and MAE/RMSE curve over time horizons.** |
 
 ---
 
